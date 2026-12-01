@@ -1,0 +1,83 @@
+
+.christmas-tree {
+  text-align: center;
+  padding: 35px 15px;
+  color: white;
+}
+
+.christmas-tree h2 {
+  color: #ffd700;
+  font-size: clamp(25px, 5vw, 38px);
+  text-shadow: 0 0 15px gold;
+}
+
+.tree {
+  width: 300px;
+  margin: 35px auto;
+  position: relative;
+}
+
+.star {
+  font-size: 65px;
+  animation: starGlow 1.5s infinite alternate;
+}
+
+.tree-part {
+  height: 125px;
+  margin: -15px auto 0;
+  background: linear-gradient(135deg, #087b36, #00351c);
+  clip-path: polygon(50% 0, 0 100%, 100% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 40px;
+  font-size: 27px;
+}
+
+.part-one {
+  width: 145px;
+}
+
+.part-two {
+  width: 225px;
+}
+
+.part-three {
+  width: 300px;
+}
+
+.trunk {
+  width: 55px;
+  height: 65px;
+  margin: auto;
+  background: linear-gradient(90deg, #673819, #a56834);
+}
+
+.tree-part span {
+  animation: lightGlow 1s infinite alternate;
+}
+
+.christmas-tree p {
+  color: #ffe7a0;
+  font-size: 18px;
+}
+
+@keyframes lightGlow {
+  from {
+    filter: brightness(0.6);
+  }
+  to {
+    filter: brightness(1.8);
+  }
+}
+
+@keyframes starGlow {
+  from {
+    transform: scale(0.9);
+    filter: drop-shadow(0 0 5px gold);
+  }
+  to {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 20px gold);
+  }
+}
